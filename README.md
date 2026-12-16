@@ -730,6 +730,7 @@ wizard - ˈwɪzərd - 巫师
 worm - wɜːrm - 蠕虫
 gemini - ˈdʒemɪnaɪ - 双子星座
 gemma - ˈdʒemə - 胞芽
+electron - ɪˈlektrɑːn - 电子
 argon - ˈɑːrɡɑːn - 氩
 carbon - ˈkɑːrbən - 碳
 hydrogen - ˈhaɪdrədʒən - 氢
@@ -872,4 +873,5 @@ mackintosh - ˈmækɪntɑːʃ - 雨衣
 flask - flæsk - 烧瓶;长颈瓶
 ranger - ˈreɪndʒər - 护林员
 jupiter - ˈdʒuːpɪtər - 木星
+skydive - ˈskaɪdaɪv - 跳伞
 ```
