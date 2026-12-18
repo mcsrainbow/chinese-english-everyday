@@ -874,4 +874,5 @@ flask - flæsk - 烧瓶;长颈瓶
 ranger - ˈreɪndʒər - 护林员
 jupiter - ˈdʒuːpɪtər - 木星
 skydive - ˈskaɪdaɪv - 跳伞
+relay - rɪˈleɪ - 接力(比赛)
 ```
