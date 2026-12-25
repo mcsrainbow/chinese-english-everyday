@@ -734,6 +734,7 @@ electron - ɪˈlektrɑːn - 电子
 argon - ˈɑːrɡɑːn - 氩
 carbon - ˈkɑːrbən - 碳
 hydrogen - ˈhaɪdrədʒən - 氢
+helium - ˈhɛliəm - 氦
 neon - ˈniːɑːn - 氖;霓虹灯
 alphabet - ˈælfəbet - 字母表
 llama - ˈlɑːmə - 羊驼
@@ -875,4 +876,5 @@ ranger - ˈreɪndʒər - 护林员
 jupiter - ˈdʒuːpɪtər - 木星
 skydive - ˈskaɪdaɪv - 跳伞
 relay - rɪˈleɪ - 接力(比赛)
+orca - ˈɔːrkə - 虎鲸
 ```
